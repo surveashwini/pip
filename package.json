@@ -1,0 +1,14 @@
+{
+  "name": "pip",
+  "version": "0.0.1",
+  "private": true,
+  "description": "An AI-powered personal life assistant",
+  "packageManager": "pnpm@12.28.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm -r run test",
+    "typecheck": "pnpm -r run typecheck"
+  }
+}
