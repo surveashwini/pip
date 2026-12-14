@@ -4,3 +4,6 @@ packages:
 
 sharedWorkspaceLockfile: true
 disallowWorkspaceCycles: true
+allowBuilds:
+  "@prisma/engines": set this to true or false
+  prisma: set this to true or false
